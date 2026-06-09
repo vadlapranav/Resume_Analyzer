@@ -1,0 +1,187 @@
+{
+  "programming_languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C", "C++", "C#", "Go",
+    "Rust", "Ruby", "PHP", "Swift", "Kotlin", "Scala", "R", "MATLAB",
+    "Perl", "Lua", "Dart", "Haskell", "Elixir", "Clojure", "Julia",
+    "Assembly", "Fortran", "COBOL", "Groovy", "Objective-C", "Shell",
+    "Bash", "PowerShell", "SQL", "PL/SQL", "T-SQL", "VBA", "Solidity"
+  ],
+  "web_frameworks": [
+    "React", "React.js", "ReactJS", "Angular", "Vue.js", "Vue", "Svelte",
+    "Next.js", "NextJS", "Nuxt.js", "Gatsby", "Django", "Flask", "FastAPI",
+    "Express.js", "Express", "Node.js", "NodeJS", "Spring Boot", "Spring",
+    "Ruby on Rails", "Rails", "Laravel", "ASP.NET", ".NET", "Blazor",
+    "Remix", "Astro", "SvelteKit", "Hono", "Fiber", "Gin", "Echo",
+    "NestJS", "Koa", "Hapi", "Fastify", "Phoenix", "Actix"
+  ],
+  "mobile_development": [
+    "React Native", "Flutter", "SwiftUI", "Jetpack Compose", "Xamarin",
+    "Ionic", "Cordova", "Kotlin Multiplatform", "Android SDK", "iOS SDK",
+    "UIKit", "ARKit", "Core ML", "Firebase"
+  ],
+  "ml_ai": [
+    "Machine Learning", "Deep Learning", "Natural Language Processing", "NLP",
+    "Computer Vision", "Reinforcement Learning", "PyTorch", "TensorFlow",
+    "Keras", "Scikit-learn", "sklearn", "Hugging Face", "HuggingFace",
+    "Transformers", "BERT", "GPT", "LLM", "Large Language Models",
+    "Generative AI", "GenAI", "Stable Diffusion", "LangChain", "LlamaIndex",
+    "RAG", "Retrieval Augmented Generation", "FAISS", "Pinecone", "Weaviate",
+    "ChromaDB", "OpenAI", "Anthropic", "Prompt Engineering",
+    "Fine-tuning", "Transfer Learning", "Feature Engineering",
+    "Neural Networks", "CNN", "RNN", "LSTM", "GAN", "Attention Mechanism",
+    "Transformer Architecture", "Sentence-BERT", "SBERT", "spaCy", "NLTK",
+    "Gensim", "Word2Vec", "XGBoost", "LightGBM", "CatBoost", "Random Forest",
+    "SVM", "Support Vector Machine", "Decision Trees", "Gradient Boosting",
+    "Clustering", "K-Means", "PCA", "Dimensionality Reduction",
+    "Time Series Analysis", "Anomaly Detection", "Recommendation Systems",
+    "Object Detection", "YOLO", "Image Segmentation", "OCR",
+    "Speech Recognition", "Text-to-Speech", "Sentiment Analysis",
+    "Named Entity Recognition", "NER", "MLflow", "Weights & Biases", "WandB",
+    "Model Deployment", "Model Optimization", "ONNX", "TensorRT",
+    "Quantization", "Pruning", "Knowledge Distillation"
+  ],
+  "data_science": [
+    "Data Analysis", "Data Science", "Data Engineering", "Data Visualization",
+    "Pandas", "NumPy", "SciPy", "Matplotlib", "Seaborn", "Plotly",
+    "Jupyter", "Jupyter Notebook", "Google Colab", "Tableau", "Power BI",
+    "Looker", "D3.js", "Apache Spark", "PySpark", "Databricks",
+    "Hadoop", "MapReduce", "Hive", "Pig", "Airflow", "Apache Airflow",
+    "dbt", "ETL", "ELT", "Data Pipeline", "Data Warehouse", "Data Lake",
+    "Data Modeling", "Star Schema", "Snowflake Schema",
+    "Statistical Analysis", "A/B Testing", "Hypothesis Testing",
+    "Regression Analysis", "Bayesian Statistics", "Exploratory Data Analysis",
+    "EDA", "Data Cleaning", "Data Wrangling", "Web Scraping",
+    "Beautiful Soup", "Scrapy", "Selenium"
+  ],
+  "databases": [
+    "PostgreSQL", "MySQL", "SQLite", "SQL Server", "Oracle", "MariaDB",
+    "MongoDB", "Cassandra", "DynamoDB", "CouchDB", "Neo4j", "ArangoDB",
+    "Redis", "Memcached", "Elasticsearch", "Solr", "InfluxDB", "TimescaleDB",
+    "Supabase", "PlanetScale", "CockroachDB", "Snowflake", "BigQuery",
+    "Redshift", "Azure SQL", "Firebase Realtime Database", "Firestore"
+  ],
+  "cloud_platforms": [
+    "AWS", "Amazon Web Services", "Azure", "Microsoft Azure", "GCP",
+    "Google Cloud Platform", "Google Cloud", "Heroku", "DigitalOcean",
+    "Vercel", "Netlify", "Railway", "Render", "Fly.io", "Cloudflare",
+    "Oracle Cloud", "IBM Cloud", "Alibaba Cloud",
+    "EC2", "S3", "Lambda", "API Gateway", "CloudFormation", "CDK",
+    "ECS", "EKS", "Fargate", "RDS", "DynamoDB", "SQS", "SNS", "SES",
+    "CloudWatch", "IAM", "VPC", "Route 53", "CloudFront",
+    "Azure Functions", "Azure DevOps", "Azure Kubernetes Service",
+    "Cloud Functions", "Cloud Run", "App Engine", "Compute Engine",
+    "Cloud Storage", "Pub/Sub", "BigQuery"
+  ],
+  "devops": [
+    "Docker", "Kubernetes", "K8s", "Helm", "Terraform", "Ansible",
+    "Puppet", "Chef", "Vagrant", "Packer", "Consul", "Vault",
+    "CI/CD", "Jenkins", "GitHub Actions", "GitLab CI", "CircleCI",
+    "Travis CI", "ArgoCD", "Flux", "Spinnaker",
+    "Prometheus", "Grafana", "Datadog", "New Relic", "Splunk", "ELK Stack",
+    "Logstash", "Kibana", "Jaeger", "Zipkin",
+    "Nginx", "Apache", "HAProxy", "Traefik", "Envoy",
+    "Linux", "Ubuntu", "CentOS", "RHEL", "Debian",
+    "Git", "GitHub", "GitLab", "Bitbucket", "SVN",
+    "Infrastructure as Code", "IaC", "Site Reliability Engineering", "SRE",
+    "Microservices", "Service Mesh", "Istio", "Linkerd"
+  ],
+  "security": [
+    "Cybersecurity", "Information Security", "Network Security",
+    "Application Security", "AppSec", "Penetration Testing", "Pen Testing",
+    "Vulnerability Assessment", "Security Auditing", "SIEM",
+    "SOC", "Incident Response", "Threat Modeling", "OWASP",
+    "Encryption", "SSL/TLS", "OAuth", "OAuth2", "JWT", "SAML", "SSO",
+    "LDAP", "Active Directory", "Firewall", "WAF", "IDS/IPS",
+    "Malware Analysis", "Forensics", "Compliance", "GDPR", "HIPAA",
+    "SOC 2", "ISO 27001", "PCI DSS", "Zero Trust", "RBAC"
+  ],
+  "frontend_tools": [
+    "HTML", "HTML5", "CSS", "CSS3", "SASS", "SCSS", "Less",
+    "Tailwind CSS", "TailwindCSS", "Bootstrap", "Material UI", "MUI",
+    "Chakra UI", "Ant Design", "Styled Components", "Emotion",
+    "Webpack", "Vite", "Rollup", "Parcel", "Babel", "ESLint", "Prettier",
+    "Jest", "Cypress", "Playwright", "Puppeteer", "Storybook",
+    "Figma", "Adobe XD", "Sketch", "Framer Motion", "GSAP",
+    "Three.js", "WebGL", "Canvas API", "SVG", "PWA",
+    "Responsive Design", "Accessibility", "WCAG", "SEO",
+    "Redux", "MobX", "Zustand", "Recoil", "Jotai", "Pinia", "Vuex",
+    "React Query", "TanStack Query", "SWR", "Apollo Client",
+    "GraphQL", "REST API", "WebSocket", "Server-Sent Events"
+  ],
+  "testing": [
+    "Unit Testing", "Integration Testing", "End-to-End Testing", "E2E",
+    "Test-Driven Development", "TDD", "Behavior-Driven Development", "BDD",
+    "pytest", "unittest", "JUnit", "Mocha", "Chai", "Jasmine", "Karma",
+    "Selenium", "Appium", "Robot Framework", "TestNG", "Mockito",
+    "Postman", "Insomnia", "Load Testing", "Performance Testing",
+    "JMeter", "Locust", "k6", "Gatling", "Code Coverage", "SonarQube"
+  ],
+  "finance_domain": [
+    "Financial Modeling", "Risk Analysis", "Risk Management",
+    "Portfolio Management", "Algorithmic Trading", "Quantitative Analysis",
+    "Quant", "Bloomberg Terminal", "Reuters", "Financial Reporting",
+    "Accounting", "Bookkeeping", "Auditing", "Tax", "Taxation",
+    "Investment Banking", "Equity Research", "Fixed Income",
+    "Derivatives", "Options", "Futures", "Forex", "Cryptocurrency",
+    "Blockchain", "DeFi", "Fintech", "Payment Processing", "Stripe",
+    "KYC", "AML", "Anti Money Laundering", "Compliance", "Basel III",
+    "IFRS", "GAAP", "SAP", "Oracle Financials", "QuickBooks",
+    "Excel", "Advanced Excel", "VBA", "Financial Analysis",
+    "Credit Analysis", "Underwriting", "Actuarial Science",
+    "Monte Carlo Simulation", "Value at Risk", "VaR"
+  ],
+  "healthcare_domain": [
+    "Electronic Health Records", "EHR", "EMR", "HIPAA", "HL7", "FHIR",
+    "Medical Imaging", "DICOM", "Radiology", "Pathology",
+    "Clinical Trials", "FDA", "Drug Discovery", "Pharmacology",
+    "Bioinformatics", "Genomics", "Proteomics", "Molecular Biology",
+    "Epidemiology", "Public Health", "Healthcare Analytics",
+    "Telemedicine", "Telehealth", "Patient Care", "Nursing",
+    "Medical Devices", "Biomedical Engineering", "Clinical Data Management",
+    "ICD-10", "CPT Codes", "Medical Coding", "Medical Billing",
+    "Healthcare IT", "Population Health", "Precision Medicine"
+  ],
+  "marketing_domain": [
+    "Digital Marketing", "SEO", "SEM", "PPC", "Google Ads", "Facebook Ads",
+    "Social Media Marketing", "Content Marketing", "Email Marketing",
+    "Marketing Automation", "HubSpot", "Salesforce", "Marketo", "Mailchimp",
+    "Google Analytics", "GA4", "Adobe Analytics", "Mixpanel", "Amplitude",
+    "Conversion Rate Optimization", "CRO", "Growth Hacking",
+    "Brand Management", "Public Relations", "PR", "Copywriting",
+    "Content Strategy", "Influencer Marketing", "Affiliate Marketing",
+    "Market Research", "Consumer Behavior", "Customer Segmentation",
+    "CLV", "Customer Lifetime Value", "Funnel Analysis", "Attribution Modeling"
+  ],
+  "project_management": [
+    "Agile", "Scrum", "Kanban", "Lean", "Waterfall", "SAFe",
+    "JIRA", "Confluence", "Trello", "Asana", "Monday.com", "Notion",
+    "Project Management", "Program Management", "Product Management",
+    "Stakeholder Management", "Risk Assessment", "Resource Planning",
+    "Sprint Planning", "Retrospective", "Standup", "Backlog Grooming",
+    "OKR", "KPI", "Roadmap", "Gantt Chart", "Critical Path",
+    "PMP", "PRINCE2", "Certified Scrum Master", "CSM",
+    "Business Analysis", "Requirements Gathering", "User Stories",
+    "Wireframing", "Prototyping", "UX Research", "Design Thinking"
+  ],
+  "soft_skills": [
+    "Leadership", "Communication", "Teamwork", "Collaboration",
+    "Problem Solving", "Critical Thinking", "Analytical Thinking",
+    "Time Management", "Adaptability", "Creativity", "Innovation",
+    "Presentation Skills", "Public Speaking", "Negotiation",
+    "Conflict Resolution", "Decision Making", "Strategic Thinking",
+    "Mentoring", "Coaching", "Cross-functional Collaboration",
+    "Stakeholder Communication", "Technical Writing", "Documentation",
+    "Attention to Detail", "Self-motivated", "Results-oriented",
+    "Customer Focus", "Emotional Intelligence", "Cultural Awareness"
+  ],
+  "emerging_tech": [
+    "Web3", "Blockchain", "Smart Contracts", "Ethereum", "Solana",
+    "NFT", "Metaverse", "AR", "Augmented Reality", "VR", "Virtual Reality",
+    "Mixed Reality", "IoT", "Internet of Things", "Edge Computing",
+    "5G", "Quantum Computing", "Digital Twin", "RPA",
+    "Robotic Process Automation", "Low-Code", "No-Code",
+    "Serverless", "JAMstack", "WebAssembly", "WASM",
+    "Autonomous Systems", "Robotics", "Drone Technology",
+    "3D Printing", "Additive Manufacturing", "Sustainability Tech"
+  ]
+}

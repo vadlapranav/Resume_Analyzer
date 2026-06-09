@@ -1,0 +1,44 @@
+Senior Full Stack Developer - AI/ML Platform
+
+Company: TechVision AI
+Location: San Francisco, CA (Remote)
+
+About the Role:
+We are looking for a Senior Full Stack Developer to join our AI/ML Platform team. You will design and build scalable web applications that power our machine learning infrastructure.
+
+Responsibilities:
+- Design and implement scalable web applications using React and Python
+- Build and maintain RESTful APIs using FastAPI or Django
+- Develop machine learning pipelines and integrate ML models into production
+- Work with databases including PostgreSQL and Redis
+- Deploy and manage services using Docker and Kubernetes on AWS
+- Collaborate with data scientists to productionize ML models
+- Write comprehensive tests and maintain CI/CD pipelines
+- Participate in code reviews and architectural discussions
+
+Requirements:
+- 4+ years of experience with Python and JavaScript
+- Strong proficiency in React.js or Vue.js for frontend development
+- Backend experience with FastAPI, Django, or Flask
+- Experience with PostgreSQL and Redis databases
+- Knowledge of Docker and Kubernetes for deployment
+- Familiarity with Machine Learning concepts and PyTorch or TensorFlow
+- Experience with CI/CD pipelines (GitHub Actions, Jenkins)
+- Understanding of RESTful API design and microservices architecture
+- Experience with cloud platforms (AWS or GCP)
+- Strong understanding of Git version control
+
+Nice to Have:
+- Experience with Natural Language Processing (NLP)
+- Knowledge of FAISS or vector databases
+- Experience with Agile/Scrum methodologies
+- Contributions to open-source projects
+- Experience with TypeScript
+- Knowledge of GraphQL
+
+What We Offer:
+- Competitive salary ($150k - $200k) and equity
+- Remote-first work environment
+- $5,000 annual learning and development budget
+- Comprehensive health and wellness benefits
+- Flexible PTO policy
